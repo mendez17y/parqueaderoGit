@@ -97,12 +97,35 @@ public class Parqueadero {
 
     
     public static void mostrarMapa() {
-        System.out.println("Funcion en desarrollo por Estudiante 2...");
+        System.out.println("\n--- MAPA DEL PARQUEADERO ---");
+        System.out.println("    0   1   2   3   4");
+        for (int i = 0; i < 5; i++) {
+            System.out.print(i + " | ");
+            for (int j = 0; j < 5; j++) {
+                System.out.print(parqueadero[i][j] + "   ");
+            }
+            System.out.println();
+        }
+        System.out.println("Leyenda: [L] Libre | [A] Automóvil | [M] Motocicleta");
     }
 
-    
     public static void consultarEspacios() {
-        System.out.println("Funcion en desarrollo por Estudiante 2...");
+        int libres = 0;
+        int ocupados = 0;
+
+        for (int i = 0; i < 5; i++) {
+            for (int j = 0; j < 5; j++) {
+                if (parqueadero[i][j].equals("L")) {
+                    libres++;
+                } else {
+                    ocupados++;
+                }
+            }
+        }
+
+        System.out.println("\n--- CONSULTA DE ESPACIOS ---");
+        System.out.println("Espacios libres: " + libres);
+        System.out.println("Espacios ocupados: " + ocupados);
     }
 
     
