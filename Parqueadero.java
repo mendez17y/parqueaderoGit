@@ -129,7 +129,23 @@ public class Parqueadero {
     }
 
     
+    
     public static void contarVehiculosPorTipo() {
-        System.out.println("Funcion de cierre pendiente...");
+        int autos = 0;
+        int motos = 0;
+
+        for (int i = 0; i < totalRegistrados; i++) {
+            if (tiposVehiculo[i].equals("A")) {
+                autos++;
+            } else if (tiposVehiculo[i].equals("M")) {
+                motos++;
+            }
+        }
+
+        System.out.println("\n=== RESUMEN FINAL DEL DÍA ===");
+        System.out.println("Total Automóviles ingresados: " + autos);
+        System.out.println("Total Motocicletas ingresadas: " + motos);
+        System.out.println("Total Vehículos registrados: " + totalRegistrados);
     }
+
 }
